@@ -2881,20 +2881,6 @@
         "lineCount": 1
       }
     ],
-    "vllm/benchmarks/lib/endpoint_request_func.py": [
-      {
-        "rule": "invalid-assignment",
-        "startColumn": 45,
-        "endColumn": 51,
-        "lineCount": 1
-      },
-      {
-        "rule": "invalid-explicit-return",
-        "startColumn": 15,
-        "endColumn": 21,
-        "lineCount": 1
-      }
-    ],
     "vllm/benchmarks/mm_processor.py": [
       {
         "rule": "missing-union-attribute",
