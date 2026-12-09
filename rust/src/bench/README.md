@@ -478,6 +478,8 @@ When `--max-concurrency` is set and `--request-rate` is `inf` (closed-loop mode)
 
 The block reports request/input/output/total token throughput plus TTFT (mean, median, percentiles) and TPOT (mean, median, P90, P99) over the detected plateau, along with the window bounds and how many requests fell inside it. Tune it with `--steady-state-threshold` (default `0.95`) and `--steady-state-min-window`, or disable with `--no-steady-state`. The result JSON carries a `steady_state` object (null when not computed).
 
+Use `--metric-percentiles 99,99.9` to report P99 and P99.9 TTFT separately.
+
 ## CLI Reference
 
 Run `vllm-bench --help` for the authoritative list. Grouped reference below.

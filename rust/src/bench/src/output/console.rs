@@ -415,7 +415,7 @@ fn print_steady_state(metrics: &crate::metrics::BenchmarkMetrics) {
         println!("{:<35} {:.2}", "Mean TTFT (ms):", ss.mean_ttft_ms);
         println!("{:<35} {:.2}", "Median TTFT (ms):", ss.median_ttft_ms);
         for (p, v) in &ss.percentiles_ttft_ms {
-            println!("{:<35} {:.2}", format!("P{} TTFT (ms):", *p as u32), v);
+            println!("{:<35} {:.2}", format!("P{} TTFT (ms):", p.abs()), v);
         }
     }
     if ss.mean_tpot_ms > 0.0 || ss.median_tpot_ms > 0.0 {
